@@ -1,0 +1,445 @@
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  .app {
+    padding: 0;
+    align-items: flex-start;
+    justify-content: center;
+    min-height: 100vh;
+    background: hsl(229, 24%, 97%);
+  }
+
+  .app__container {
+    width: min(100%, 480px);
+    max-width: 100%;
+    border-radius: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    overflow: hidden;
+  }
+
+  .sidebar {
+    border-radius: 0 0 1.5rem 1.5rem;
+    padding: 1.5rem 1.25rem;
+    background-image: url(../../assets/images/bg-sidebar-mobile.svg);
+    background-size: cover;
+    background-position: center;
+    min-height: 10rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .sidebar__list {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .sidebar__item,
+  .sidebar__item.is-active {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.5rem 0.25rem;
+  }
+
+  .sidebar__info {
+    display: none;
+  }
+
+  .form {
+    padding: 0 1.5rem 5.5rem;
+  }
+
+  .form__element {
+    margin-top: -4rem;
+    padding: 2rem 1.5rem 2rem;
+    border-radius: 1.5rem;
+    background: #fff;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .form__thank-you {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 0 auto;
+    gap: 1rem;
+  }
+
+  .form__legend {
+    font-size: 1.75rem;
+  }
+
+  .form__fieldset {
+    min-width: 0;
+  }
+
+  .plan-cards {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1.25rem 0 1.5rem;
+  }
+
+  .plan-card {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .plan-card__icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .plan-card__content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+
+  .plan-card__title,
+  .plan-card__price,
+  .plan-card__note {
+    text-align: left;
+  }
+
+  .plan-card__title {
+    font-size: 1rem;
+  }
+
+  .plan-card__price {
+    font-size: 0.95rem;
+  }
+
+  .plan-card__note {
+    font-size: 0.82rem;
+  }
+
+  .addons-cards {
+    gap: 0.9rem;
+  }
+
+  .addon-card {
+    grid-template-columns: auto 1fr auto;
+    padding: 1rem;
+  }
+
+  .addon-card__title {
+    font-size: 1rem;
+  }
+
+  .addon-card__description {
+    font-size: 0.82rem;
+  }
+
+  .addon-card__price {
+    font-size: 0.95rem;
+  }
+
+  .summary-card {
+    padding: 1rem;
+  }
+
+  .summary-card__top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .summary-card__plan-price {
+    align-self: flex-start;
+  }
+
+  .summary-total {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .summary-total__price {
+    align-self: flex-start;
+  }
+
+  .billing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.85rem 1rem;
+    margin-top: 1.5rem;
+    gap: 1rem;
+    background: hsl(231, 100%, 98%);
+    border-radius: 12px;
+  }
+
+  .billing-toggle__label {
+    font-size: 0.95rem;
+  }
+
+  .billing-toggle__switch {
+    width: 3.25rem;
+    height: 1.6rem;
+  }
+
+  .billing-toggle__thumb {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  .form__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 2rem;
+    position: static;
+    background: transparent;
+    padding: 0;
+  }
+
+  .form__thank-you {
+    min-height: auto;
+    padding: 2rem 0 0;
+    gap: 1rem;
+  }
+
+  .thank-you__icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .thank-you__title {
+    font-size: 1.75rem;
+  }
+
+  .thank-you__text {
+    max-width: 100%;
+    margin: 0 auto;
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .app__container.is-thank-you {
+    grid-template-columns: 1fr;
+  }
+
+  .button--secondary {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 410px) {
+  .app__container {
+    width: 100%;
+    padding: 0;
+  }
+
+  .sidebar {
+    padding: 1.25rem 1rem;
+    min-height: 8.5rem;
+  }
+
+  .sidebar__list {
+    gap: 0.75rem;
+  }
+
+  .sidebar__item,
+  .sidebar__item.is-active {
+    padding: 0.4rem 0.2rem;
+  }
+
+  .form {
+    padding: 0 1rem 4.5rem;
+  }
+
+  .form__element {
+    margin-top: -3rem;
+    padding: 1.5rem 1rem 1.5rem;
+    gap: 1rem;
+  }
+
+  .form__legend {
+    font-size: 1.5rem;
+  }
+
+  .plan-card {
+    padding: 0.95rem;
+    gap: 0.75rem;
+  }
+
+  .plan-card__icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .plan-card__title {
+    font-size: 0.95rem;
+  }
+
+  .plan-card__price {
+    font-size: 0.9rem;
+  }
+
+  .plan-card__note {
+    font-size: 0.78rem;
+  }
+
+  .addon-card {
+    padding: 0.85rem;
+    gap: 0.75rem;
+  }
+
+  .summary-card {
+    padding: 0.9rem;
+  }
+
+  .summary-card__top {
+    gap: 0.5rem;
+  }
+
+  .summary-total {
+    gap: 0.4rem;
+  }
+
+  .billing-toggle {
+    padding: 0.75rem 0.9rem;
+    gap: 0.75rem;
+  }
+
+  .thank-you__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .thank-you__title {
+    font-size: 1.5rem;
+  }
+
+  .thank-you__text {
+    font-size: 0.9rem;
+  }
+
+  .form__actions {
+    gap: 0.6rem;
+  }
+
+  .form__actions .button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 410px) and (min-width: 310px) {
+  .app__container {
+    width: 100%;
+    padding: 0;
+  }
+
+  .sidebar {
+    min-height: 8rem;
+    padding: 1.1rem 0.9rem;
+  }
+
+  .sidebar__list {
+    gap: 0.6rem;
+  }
+
+  .sidebar__item,
+  .sidebar__item.is-active {
+    padding: 0.35rem 0.2rem;
+  }
+
+  .form {
+    padding: 0 0.9rem 4rem;
+  }
+
+  .form__element {
+    margin-top: -2.5rem;
+    padding: 1.25rem 0.85rem 1.5rem;
+  }
+
+  .form__legend {
+    font-size: 1.4rem;
+  }
+
+  .plan-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.9rem;
+  }
+
+  .plan-card__content {
+    width: 100%;
+  }
+
+  .plan-card__title {
+    font-size: 0.95rem;
+  }
+
+  .plan-card__price {
+    font-size: 0.85rem;
+  }
+
+  .plan-card__note {
+    font-size: 0.75rem;
+  }
+
+  .addon-card {
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem;
+  }
+
+  .summary-card {
+    padding: 0.85rem;
+  }
+
+  .summary-card__top {
+    gap: 0.5rem;
+  }
+
+  .billing-toggle {
+    padding: 0.7rem 0.8rem;
+    gap: 0.6rem;
+  }
+
+  .thank-you__icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .thank-you__title {
+    font-size: 1.4rem;
+  }
+
+  .thank-you__text {
+    font-size: 0.85rem;
+  }
+
+  .form__actions {
+    gap: 0.5rem;
+  }
+}

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./src/css/reset.css">
+  <link rel="stylesheet" href="./src/css/style.css">
+  <link rel="stylesheet" href="./src/css/responsive.css">
+  <script src="./src/js/index.js" defer></script>
+
+  <title>Frontend Mentor | Multi-step form</title>
+
+</head>
+
+<body>
+  <main class="app">
+    <div class="app__container">
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <nav class="sidebar__nav" aria-label="Form steps">
+          <ul class="sidebar__list">
+
+            <li class="sidebar__item is-active" data-step="1">
+              <span class="sidebar__number">1</span>
+              <div class="sidebar__info">
+                <span class="sidebar__step">Step 1</span>
+                <span class="sidebar__title">Your info</span>
+              </div>
+            </li>
+
+            <li class="sidebar__item" data-step="2">
+              <span class="sidebar__number">2</span>
+              <div class="sidebar__info">
+                <span class="sidebar__step">Step 2</span>
+                <span class="sidebar__title">Select plan</span>
+              </div>
+            </li>
+
+            <li class="sidebar__item" data-step="3">
+              <span class="sidebar__number">3</span>
+              <div class="sidebar__info">
+                <span class="sidebar__step">Step 3</span>
+                <span class="sidebar__title">Add-ons</span>
+              </div>
+            </li>
+
+            <li class="sidebar__item" data-step="4">
+              <span class="sidebar__number">4</span>
+              <div class="sidebar__info">
+                <span class="sidebar__step">Step 4</span>
+                <span class="sidebar__title">Summary</span>
+              </div>
+            </li>
+
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- FORM CONTENT -->
+      <section class="form" data-step="1">
+
+        <form class="form__element" novalidate>
+
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">Personal info</legend>
+
+            <p class="form__description">
+              Please provide your name, email address, and phone number.
+            </p>
+
+            <!-- NAME -->
+            <div class="form__group">
+              <label for="name" class="form__label">Name</label>
+              <input type="text" id="name" name="name" class="form__input" placeholder="e.g. Stephen King" required
+                aria-required="true" data-field="name" />
+              <span class="form__error" id="error-name" role="alert"></span>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="form__group">
+              <label for="email" class="form__label">Email Address</label>
+              <input type="email" id="email" name="email" class="form__input" placeholder="e.g. stephenking@lorem.com"
+                required aria-required="true" data-field="email" />
+              <span class="form__error" id="error-email" role="alert"></span>
+            </div>
+
+            <!-- PHONE -->
+            <div class="form__group">
+              <label for="phone" class="form__label">Phone Number</label>
+              <input type="tel" id="phone" name="phone" class="form__input" placeholder="e.g. +1 234 567 890" required
+                aria-required="true" data-field="phone" />
+              <span class="form__error" id="error-phone" role="alert"></span>
+            </div>
+
+          </fieldset>
+
+          <!-- ACTIONS -->
+          <div class="form__actions">
+            <button type="submit" class="button button--primary" data-next>
+              Next Step
+            </button>
+          </div>
+
+        </form>
+
+      </section>
+
+      <section class="form form__step is-hidden" data-step="2">
+        <div class="form__element">
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">Select your plan</legend>
+            <p class="form__description">
+              You have the option of monthly or yearly billing.
+            </p>
+
+            <div class="plan-cards">
+              <label class="plan-card plan-card--active">
+                <input type="radio" name="plan" value="arcade" checked hidden>
+                <img src="./assets/images/icon-arcade.svg" alt="Arcade icon" class="plan-card__icon">
+                <div class="plan-card__content">
+                  <span class="plan-card__title">Arcade</span>
+                  <span class="plan-card__price">$90/yr</span>
+                  <span class="plan-card__note">2 months free</span>
+                </div>
+              </label>
+
+              <label class="plan-card">
+                <input type="radio" name="plan" value="advanced" hidden>
+                <img src="./assets/images/icon-advanced.svg" alt="Advanced icon" class="plan-card__icon">
+                <div class="plan-card__content">
+                  <span class="plan-card__title">Advanced</span>
+                  <span class="plan-card__price">$120/yr</span>
+                  <span class="plan-card__note">2 months free</span>
+                </div>
+              </label>
+
+              <label class="plan-card">
+                <input type="radio" name="plan" value="pro" hidden>
+                <img src="./assets/images/icon-pro.svg" alt="Pro icon" class="plan-card__icon">
+                <div class="plan-card__content">
+                  <span class="plan-card__title">Pro</span>
+                  <span class="plan-card__price">$150/yr</span>
+                  <span class="plan-card__note">2 months free</span>
+                </div>
+              </label>
+            </div>
+
+            <div class="billing-toggle">
+              <span class="billing-toggle__label">Monthly</span>
+              <button type="button" class="billing-toggle__switch" aria-pressed="true">
+                <span class="billing-toggle__thumb"></span>
+              </button>
+              <span class="billing-toggle__label billing-toggle__label--active">Yearly</span>
+            </div>
+          </fieldset>
+
+          <div class="form__actions">
+            <button type="button" class="button button--secondary" data-prev>
+              Go Back
+            </button>
+            <button type="button" class="button button--primary" data-next>
+              Next Step
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="form form__step is-hidden" data-step="3">
+        <div class="form__element">
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">Pick add-ons</legend>
+            <p class="form__description">
+              Add-ons help enhance your gaming experience.
+            </p>
+
+            <div class="addons-cards">
+              <label class="addon-card">
+                <input type="checkbox" name="addons" value="online-service" hidden>
+                <span class="addon-card__checkbox"></span>
+                <div class="addon-card__content">
+                  <span class="addon-card__title">Online service</span>
+                  <span class="addon-card__description">Access to multiplayer games</span>
+                </div>
+                <span class="addon-card__price">+$1/mo</span>
+              </label>
+
+              <label class="addon-card">
+                <input type="checkbox" name="addons" value="larger-storage" hidden>
+                <span class="addon-card__checkbox"></span>
+                <div class="addon-card__content">
+                  <span class="addon-card__title">Larger storage</span>
+                  <span class="addon-card__description">Extra 1TB of cloud save</span>
+                </div>
+                <span class="addon-card__price">+$2/mo</span>
+              </label>
+
+              <label class="addon-card">
+                <input type="checkbox" name="addons" value="customizable-profile" hidden>
+                <span class="addon-card__checkbox"></span>
+                <div class="addon-card__content">
+                  <span class="addon-card__title">Customizable profile</span>
+                  <span class="addon-card__description">Custom theme on your profile</span>
+                </div>
+                <span class="addon-card__price">+$2/mo</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__actions">
+            <button type="button" class="button button--secondary" data-prev>
+              Go Back
+            </button>
+            <button type="button" class="button button--primary" data-next>
+              Next Step
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="form form__step is-hidden" data-step="4">
+        <div class="form__element">
+          <fieldset class="form__fieldset">
+            <legend class="form__legend">Finishing up</legend>
+            <p class="form__description">
+              Double-check everything looks OK before confirming.
+            </p>
+
+            <div class="summary-card">
+              <div class="summary-card__top">
+                <div class="summary-card__plan">
+                  <span class="summary-card__plan-name">Arcade (Monthly)</span>
+                  <button type="button" class="summary-card__change" data-change-step="2">Change</button>
+                </div>
+                <span class="summary-card__plan-price">$9/mo</span>
+              </div>
+
+              <div class="summary-addons"></div>
+            </div>
+
+            <div class="summary-total">
+              <span class="summary-total__label">Total (per month)</span>
+              <span class="summary-total__price">+$12/mo</span>
+            </div>
+          </fieldset>
+
+          <div class="form__actions">
+            <button type="button" class="button button--secondary" data-prev>
+              Go Back
+            </button>
+            <button type="button" class="button button--primary" data-confirm>
+              Confirm
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="form form__step is-hidden" data-step="5">
+        <div class="form__element form__thank-you">
+          <img src="./assets/images/icon-thank-you.svg" alt="Thank you icon" class="thank-you__icon">
+          <h1 class="thank-you__title">Thank you!</h1>
+          <p class="thank-you__text">
+            Thanks for confirming your subscription! We hope you have fun using our platform. If you need support, feel
+            free to email us.
+          </p>
+        </div>
+      </section>
+    </div>
+
+  </main>
+</body>
+
+</html>

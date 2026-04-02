@@ -1,0 +1,19 @@
+/* =========================
+   RESET
+========================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Ubuntu", sans-serif;
+  background: #BFE2FD;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
