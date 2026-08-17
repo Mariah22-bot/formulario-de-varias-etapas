@@ -34,37 +34,20 @@ O objetivo deste projeto é criar um fluxo de cadastro/avaliação passo a passo
 └── README.md        # Documentação do projeto
 
 ```
-🔧 Como Executar o Projeto
-Pré-requisitos
-Você só precisa de um navegador web atualizado (Google Chrome, Firefox, Edge, etc.).
+## 🔧 Como Executar o Projeto
 
-Passo a passo
-Clone o repositório:
+### Pré-requisitos
 
-Bash
-git clone [https://github.com/Mariah22-bot/formulario-de-varias-etapas.git](https://github.com/Mariah22-bot/formulario-de-varias-etapas.git)
-Acesse o diretório do projeto:
+Você só precisa de um navegador web atualizado (Google Chrome, Firefox, Edge, Safari, etc.).
 
-Bash
-cd formulario-de-varias-etapas
-Abra o projeto:
+### Passo a Passo
 
-Dê um duplo clique no arquivo index.html para abrir diretamente no navegador, ou utilize a extensão Live Server no VS Code.
+1. **Clone o repositório:**
 
-🤝 Contribuição
-Contribuições são super bem-vindas! Se você quiser melhorar o projeto:
+   ```bash
+   git clone [https://github.com/Mariah22-bot/formulario-de-varias-etapas.git](https://github.com/Mariah22-bot/formulario-de-varias-etapas.git)
 
-Faça um Fork do repositório.
-
-Crie uma Branch para sua funcionalidade (git checkout -b feature/minha-feature).
-
-Faça Commit das suas alterações (git commit -m 'feat: adiciona nova funcionalidade').
-
-Envie para o GitHub (git push origin feature/minha-feature).
-
-Abra um Pull Request.
-
-📄 Licença
-Este projeto está sob a licença MIT.
-
-Feito com 💜 por MariÁH
+2. **Acesse o diretório do projeto:**
+   
+   ```bash
+    cd formulario-de-varias-etapas
